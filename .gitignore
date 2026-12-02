@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.py[cod]
+/models/
+/third_party/
+/runs/
+/output/
+.env
+.env.*
+*.blend
+*.blend1
+*.mp4
+*.safetensors
